@@ -15,4 +15,4 @@ I'm Macedonian, grew up between Macedonia and Qatar, and study CS & AI at IE Uni
 
 **off-screen:** I love rock climbing and every water or snow sport you can name. I swim, hit the gym and run the occasional half-marathon. I played cello for six years and basketball for over ten.
 
-[play my games](https://kirilpetrovski.com/play/) · [portfolio](https://kirilpetrovski.com) · [linkedin](https://linkedin.com/in/kiril-petrovski) · [x](https://x.com/pl1rik) · [email](mailto:kirilpetrovski2005@gmail.com)
+[play my games](https://kirilp.itch.io/) · [portfolio](https://kirilpetrovski.com) · [linkedin](https://linkedin.com/in/kiril-petrovski) · [x](https://x.com/pl1rik) · [email](mailto:kirilpetrovski2005@gmail.com)
