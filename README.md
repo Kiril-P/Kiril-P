@@ -1,8 +1,12 @@
 ### [<img src="assets/trail.svg" width="21" height="21" align="absmiddle" alt="Portfolio">](https://kirilpetrovski.com) hey, i'm kiril
 
-I work on the mobile app at [naiss ride](https://kirilpetrovski.com/work/naiss-ride/) and build web apps at [EaseAccess24](https://kirilpetrovski.com/work/easeaccess24/). On weekends I make [games](https://kirilpetrovski.com/play/).
+I grew up between Macedonia and Qatar. These days I'm in Madrid studying CS & AI at IE University.
 
-I grew up between Macedonia and Qatar. Now I study CS & AI at IE University in Madrid.
+I make [games](https://kirilpetrovski.com/play/) on weekends. Somehow that became part of my day job, too.
+
+I'm on the mobile team at [naiss ride](https://kirilpetrovski.com/work/naiss-ride/), a carpooling app in Spain. Designing a party game gets interesting when one of your players has both hands on the wheel. So I made one where the driver can play just by calling out a number from 1 to 10.
+
+I joined [EaseAccess24](https://kirilpetrovski.com/work/easeaccess24/) for a summer internship and stuck around as a full-stack engineer. Two teammates and I built a retailer's first online store in Macedonian, Albanian and English.
 
 **lately**
 
