@@ -7,11 +7,17 @@ I build apps people actually open. Right now that's two jobs:
 
 I'm Macedonian, grew up between Macedonia and Qatar, and study CS & AI at IE University in Madrid.
 
-**lately**
+**projects**
 
-- [DEVOLUTION](https://kirilp.itch.io/devolution): we turned a DevOps assignment into a game about running a software studio. It's 2000, you've got $2,000 and a cat, and Rosa's Bakery needs a website in six weeks.
-- [Merge Goblin](https://github.com/Kiril-P/merge-goblin): I put a little goblin in my Mac's menu bar. I hit `⌥⌘G`, type a PR number and he drafts a review I can edit before posting.
-- game jams, too many of them. In [Polygon Protocol](https://kirilp.itch.io/polygon-protocol) you start as a circle. Every side you gain gives you another direction to shoot in. I made it solo over a weekend and then forgot to stop. It has four bosses now.
+- [**Bad Company**](https://bad-company-depot.onrender.com/) — 10 phones, 9 bridges. Share one and you both fall.
+- [**Bean Talk**](https://github.com/Kiril-P/bean-talk) — We trained 783 neural nets 23.2× faster with OpenMP.
+- [**DEVOLUTION**](https://kirilp.itch.io/devolution) — Run a software studio. Debug Java to make payroll.
+- [**Merge Goblin**](https://github.com/Kiril-P/merge-goblin) — My menu bar goblin has reviewed 500+ PRs at work.
+- [**Contrail**](https://github.com/Kiril-P/contrail) — Neon cursor trails on macOS. Zero permissions.
+- [**Polygon Protocol**](https://kirilp.itch.io/polygon-protocol) — Every corner is a gun. You start as a circle.
+- [**Chess Anomaly Detection**](https://github.com/Kiril-P/chess-anomaly-detection) — 500k games → 312 profiles to review.
+- [**Goblin Payday**](https://kirilp.itch.io/goblin-payday) — You’re a rigged slot machine. Your jackpot is a jailbreak.
+- [**Cleanr**](https://www.getcleanr.io/) — I led the app team behind 600+ cleanings in Madrid.
 
 **off-screen:** I love rock climbing and every water or snow sport you can name. I swim, hit the gym and run the occasional half-marathon. I played cello for six years and basketball for over ten.
 
