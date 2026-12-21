@@ -7,11 +7,17 @@ I build apps people actually open. Right now that's two jobs:
 
 I'm Macedonian, grew up between Macedonia and Qatar, and study CS & AI at IE University in Madrid.
 
-**lately**
+**projects**
 
-- [DEVOLUTION](https://kirilp.itch.io/devolution): we turned a DevOps assignment into a game about running a software studio. It's 2000, you've got $2,000 and a cat, and Rosa's Bakery needs a website in six weeks.
-- [Merge Goblin](https://github.com/Kiril-P/merge-goblin): I put a little goblin in my Mac's menu bar. I hit `⌥⌘G`, type a PR number and he drafts a review I can edit before posting.
-- game jams, too many of them. In [Polygon Protocol](https://kirilp.itch.io/polygon-protocol) you start as a circle. Every side you gain gives you another direction to shoot in. I made it solo over a weekend and then forgot to stop. It has four bosses now.
+- [**Bad Company**](https://bad-company-depot.onrender.com/) — A party game for up to 10. Your phone is the controller.
+- [**Bean Talk**](https://github.com/Kiril-P/bean-talk) — Do AI beans gather more fruit if they can talk?
+- [**DEVOLUTION**](https://kirilp.itch.io/devolution) — Start a software studio with $2,000 and a cat.
+- [**Merge Goblin**](https://github.com/Kiril-P/merge-goblin) — Draft and edit PR reviews in your Mac’s menu bar.
+- [**Contrail**](https://github.com/Kiril-P/contrail) — A glowing cursor trail for Mac screen recordings.
+- [**Polygon Protocol**](https://kirilp.itch.io/polygon-protocol) — Start as a circle. Each new corner fires a bullet.
+- [**Chess Anomaly Detection**](https://github.com/Kiril-P/chess-anomaly-detection) — 500k games, 312 players to review.
+- [**Goblin Payday**](https://kirilp.itch.io/goblin-payday) — Match goblins on a rigged slot machine to crack vaults.
+- [**Cleanr**](https://www.getcleanr.io/) — Madrid residents booked 600+ cleanings through our app.
 
 **off-screen:** I love rock climbing and every water or snow sport you can name. I swim, hit the gym and run the occasional half-marathon. I played cello for six years and basketball for over ten.
 
