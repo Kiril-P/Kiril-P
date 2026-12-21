@@ -9,13 +9,13 @@ I'm Macedonian, grew up between Macedonia and Qatar, and study CS & AI at IE Uni
 
 **projects**
 
-- [**Bad Company**](https://bad-company-depot.onrender.com/) — 10 phones, 9 bridges. Share one and it snaps.
+- [**Bad Company**](https://bad-company-depot.onrender.com/) — 10 phones, 9 bridges. Share one and you both fall.
 - [**Bean Talk**](https://github.com/Kiril-P/bean-talk) — We trained 783 neural nets 23.2× faster with OpenMP.
-- [**DEVOLUTION**](https://kirilp.itch.io/devolution) — A studio sim where you debug Java to make payroll.
+- [**DEVOLUTION**](https://kirilp.itch.io/devolution) — Run a software studio. Debug Java to make payroll.
 - [**Merge Goblin**](https://github.com/Kiril-P/merge-goblin) — My menu bar goblin has reviewed 500+ PRs at work.
-- [**Contrail**](https://github.com/Kiril-P/contrail) — Cursor trails on every Mac display. No permissions.
+- [**Contrail**](https://github.com/Kiril-P/contrail) — Neon cursor trails on macOS. Zero permissions.
 - [**Polygon Protocol**](https://kirilp.itch.io/polygon-protocol) — Every corner is a gun. You start as a circle.
-- [**Chess Anomaly Detection**](https://github.com/Kiril-P/chess-anomaly-detection) — We tested 7 models on 500k games.
+- [**Chess Anomaly Detection**](https://github.com/Kiril-P/chess-anomaly-detection) — 500k games → 312 profiles to review.
 - [**Goblin Payday**](https://kirilp.itch.io/goblin-payday) — You’re a rigged slot machine. Your jackpot is a jailbreak.
 - [**Cleanr**](https://www.getcleanr.io/) — I led the app team behind 600+ cleanings in Madrid.
 
