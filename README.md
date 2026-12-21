@@ -9,15 +9,15 @@ I'm Macedonian, grew up between Macedonia and Qatar, and study CS & AI at IE Uni
 
 **projects**
 
-- [**Bad Company**](https://bad-company-depot.onrender.com/) — A party game for up to 10. Your phone is the controller.
-- [**Bean Talk**](https://github.com/Kiril-P/bean-talk) — Do AI beans gather more fruit if they can talk?
-- [**DEVOLUTION**](https://kirilp.itch.io/devolution) — Start a software studio with $2,000 and a cat.
-- [**Merge Goblin**](https://github.com/Kiril-P/merge-goblin) — Draft and edit PR reviews in your Mac’s menu bar.
-- [**Contrail**](https://github.com/Kiril-P/contrail) — A glowing cursor trail for Mac screen recordings.
-- [**Polygon Protocol**](https://kirilp.itch.io/polygon-protocol) — Start as a circle. Each new corner fires a bullet.
-- [**Chess Anomaly Detection**](https://github.com/Kiril-P/chess-anomaly-detection) — 500k games, 312 players to review.
-- [**Goblin Payday**](https://kirilp.itch.io/goblin-payday) — Match goblins on a rigged slot machine to crack vaults.
-- [**Cleanr**](https://www.getcleanr.io/) — Madrid residents booked 600+ cleanings through our app.
+- [**Bad Company**](https://bad-company-depot.onrender.com/) — 10 phones, 9 bridges. Share one and it snaps.
+- [**Bean Talk**](https://github.com/Kiril-P/bean-talk) — We trained 783 neural nets 23.2× faster with OpenMP.
+- [**DEVOLUTION**](https://kirilp.itch.io/devolution) — A studio sim where you debug Java to make payroll.
+- [**Merge Goblin**](https://github.com/Kiril-P/merge-goblin) — My menu bar goblin has reviewed 500+ PRs at work.
+- [**Contrail**](https://github.com/Kiril-P/contrail) — Cursor trails on every Mac display. No permissions.
+- [**Polygon Protocol**](https://kirilp.itch.io/polygon-protocol) — Every corner is a gun. You start as a circle.
+- [**Chess Anomaly Detection**](https://github.com/Kiril-P/chess-anomaly-detection) — We tested 7 models on 500k games.
+- [**Goblin Payday**](https://kirilp.itch.io/goblin-payday) — You’re a rigged slot machine. Your jackpot is a jailbreak.
+- [**Cleanr**](https://www.getcleanr.io/) — I led the app team behind 600+ cleanings in Madrid.
 
 **off-screen:** I love rock climbing and every water or snow sport you can name. I swim, hit the gym and run the occasional half-marathon. I played cello for six years and basketball for over ten.
 
